@@ -57,7 +57,7 @@ nav.top .btn{min-height:44px;padding:0 18px;font-size:15px}
 @media(max-width:860px){nav.top .links{display:none}nav.top .btn{margin-left:auto}}
 
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden}
+.hero{position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden}
 .bg{position:absolute;inset:-4%;z-index:0;background:url(hero.webp) center 60%/cover no-repeat;animation:kb 30s ease-in-out infinite alternate;will-change:transform}
 @media(max-width:700px){.bg{background-image:url(hero-sm.webp);background-position:62% 60%}}
 @keyframes kb{from{transform:scale(1.02) translate3d(var(--px,0),var(--py,0),0)}to{transform:scale(1.1) translate3d(var(--px,0),var(--py,0),0)}}
